@@ -1,64 +1,117 @@
-# 👩🏻‍💻 SHIVANGI KESARWANI
+👩🏻‍💻 SHIVANGI KESARWANI
 
-\<p align="center">
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Computer+Science+Student+%F0%9F%8E%93;Java+Developer+%E2%98%95;Problem+Solver+%F0%9F%A7%A9;Building+Ideas+Into+Reality+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=600\&lines=Computer+Science+Student+%F0%9F%8E%93;Java+Developer+%E2%98%95;Problem+Solver+%F0%9F%A7%A9;Building+Ideas+Into+Reality+%F0%9F%9A%80)" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Science+Undergraduate+%F0%9F%8E%93;Java+Developer+%E2%98%95;Problem+Solver+%F0%9F%A7%A9;Building+Ideas+Into+Reality+%F0%9F%9A%80" />
+</p>
 
-\<p align="center">
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=180&color=gradient&text=Welcome%20To%20My%20GitHub&fontSize=35&fontColor=ffffff&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=180\&color=gradient\&text=Welcome%20To%20My%20GitHub\&fontSize=35\&fontColor=ffffff\&animation=fadeIn)" width="100%"/>
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=gradient&text=Welcome%20To%20My%20GitHub&fontSize=35&fontColor=ffffff&animation=fadeIn" width="100%"/>
+</p>
 
-### 💫 `$ whoami`
+<h2 align="center">💫 About Me</h2>
 
-```yaml
 name: Shivangi Kesarwani
 education: B.Tech Computer Science Engineering
 university: VIT Vellore
 graduation: 2028
+cgpa: 8.84
+
+interests:
+  - Software Development
+  - Data Structures & Algorithms
+  - Full Stack Development
+  - Problem Solving
+
 currently_learning:
   - Advanced Java
   - Data Structures & Algorithms
-  - Full Stack Development
-mindset: "Learn. Build. Debug. Repeat."
-```
+  - Web Development
 
-### ⚡ About Me
+motto: "Learn. Build. Debug. Repeat."
 
-- 🎓 Third-year CSE student at VIT Vellore.
-- 💻 Passionate about software development.
-- ☕ Java is my primary programming language.
-- 🧠 Practicing Data Structures & Algorithms.
-- 🚀 Building real-world software projects.
-- 🎯 Aspiring Software Engineer.
+🎓 Third-year Computer Science student at VIT Vellore.
 
-### 🛠️ My Tech Stack
+💻 Passionate about programming and software development.
 
-\<p align="center"> \<img src="[https://skillicons.dev/icons?i=java,c,python,html,css,js,mysql,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=java,c,python,html,css,js,mysql,git,github,vscode\&theme=dark)"/> \</p>
+☕ Java is my primary programming language.
 
-### 🚀 Featured Projects
+🧠 Actively practicing Data Structures & Algorithms.
 
-**🏢 Smart Hall & Event Management System**
+🚀 Building projects and exploring new technologies.
 
-- Hall booking and event management.
-- MySQL database and Flask backend.
+🎯 Aspiring Software Engineer.
 
-**🔄 ReBuyX – Return Recovery Platform**
+<h2 align="center">⚡ Tech Stack</h2>
 
-- E-commerce returns and exchange management.
-- Next.js, React, TypeScript and Tailwind CSS.
+<p align="center">   <img src="https://skillicons.dev/icons?i=java,c,python,html,css,js,typescript,mysql,react,nextjs,git,github,vscode&theme=dark" /> </p>
 
-### 📊 GitHub Analytics
+<h2 align="center">🚀 Featured Projects</h2>
 
-\<p align="center"> \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/> \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)"/> \</p>
+<table> <tr> <td width="50%" valign="top">
 
-### 🐍 Contribution Activity
+⚙️ Automated Compiler Code Optimization
 
-\<p align="center"> \<img src="[https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg)" width="100%"/> \</p>
+Compiler optimization project developed using C.
 
-### 🌐 Connect With Me
+Tech: C, Compiler Design
 
-\<p align="center"> \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/shivangi-kesarwani-4153aa358/](https://www.linkedin.com/in/shivangi-kesarwani-4153aa358/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://leetcode.com/u/SHIVANGI7002/](https://leetcode.com/u/SHIVANGI7002/)"> \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/> \</a> \</p>
+📂 View Repository
 
-\<p align="center"> \<i>"Great things are built one commit at a time." 💜\</i> \</p>
+</td> <td width="50%" valign="top">
 
-\<p align="center"> \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)" width="100%"/> \</p>
+🔐 XV6 File Access Auditing
+
+Operating system project focused on file access auditing in XV6.
+
+Tech: C, Operating Systems
+
+📂 View Repository
+
+</td> </tr> <tr> <td width="50%" valign="top">
+
+🌐 Network Monitoring System
+
+Network monitoring project built using TypeScript.
+
+Tech: TypeScript
+
+📂 View Repository
+
+</td> <td width="50%" valign="top">
+
+🎮 Chicken Invader
+
+Browser-based game development project.
+
+Tech: HTML
+
+📂 View Repository
+
+</td>
+</tr>
+</table>
+
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SHIVANGI020102&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHIVANGI020102&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SHIVANGI020102&theme=tokyonight&hide_border=true" />
+</p>
+
+<h2 align="center">💻 Coding Profiles</h2>
+
+<p align="center">   <a href="https://leetcode.com/u/SHIVANGI7002/">     <img src="https://img.shields.io/badge/LeetCode-Solve%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />   </a>   <a href="https://github.com/SHIVANGI020102">     <img src="https://img.shields.io/badge/GitHub-Explore%20Projects-181717?style=for-the-badge&logo=github&logoColor=white" />   </a> </p>
+
+<h2 align="center">🌐 Connect With Me</h2>
+
+<p align="center">   <a href="https://www.linkedin.com/in/shivangi-kesarwani-4153aa358/">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />   </a>   <a href="https://leetcode.com/u/SHIVANGI7002/">     <img src="https://img.shields.io/badge/LeetCode-Follow-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />   </a>   <a href="mailto:">     <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />   </a> </p>
+
+<p align="center">   <i>"Great things are built one commit at a time." 💜</i> </p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
+</p>
