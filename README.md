@@ -43,7 +43,7 @@ motto: "Learn. Build. Debug. Repeat."
 
 <h2 align="center">⚡ Tech Stack</h2>
 
-<p align="center">   <img src="https://skillicons.dev/icons?i=java,c,python,html,css,js,typescript,mysql,react,nextjs,git,github,vscode&theme=dark" /> </p>
+<p align="center">   <img src="https://skillicons.dev/icons?i=java,c,python,html,css,js,mysql,react,nextjs,git,github,vscode&theme=dark" /> </p>
 
 <h2 align="center">🚀 Featured Projects</h2>
 
